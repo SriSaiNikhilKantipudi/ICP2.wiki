@@ -1,0 +1,9 @@
+                                                    ICP2
+                                                   PYTHON
+                                                                                                       k sri sai nikhil
+In this lesson we reviewed
+a. Working with for loops
+b. Working with Tuples, Lists, Functions
+c.Various kinds of Loops: definite and indefinite loops, using files in loops, Nested Loops
+
+1.python program to take student weights as inputs in lbs in a list and display their weights in kgs
