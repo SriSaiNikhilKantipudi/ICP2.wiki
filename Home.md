@@ -12,3 +12,11 @@ c.Various kinds of Loops: definite and indefinite loops, using files in loops, N
 
 2. python program to return the even places of the string using functions
 
+![](https://github.com/SriSaiNikhilKantipudi/ICP2/blob/master/Screenshot%20(2).png)
+
+3.python program to find word count in a file for each line
+
+![](https://github.com/SriSaiNikhilKantipudi/ICP2/blob/master/Screenshot%20(3).png)
+
+
+![](https://github.com/SriSaiNikhilKantipudi/ICP2/blob/master/Screenshot%20(4).png)
