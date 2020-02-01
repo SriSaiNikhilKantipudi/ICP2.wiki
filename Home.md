@@ -1,6 +1,6 @@
                                                     ICP2
                                                    PYTHON
-                                                                                                       k sri sai nikhil
+                                                                                k sri sai nikhil
 In this lesson we reviewed
 a. Working with for loops
 b. Working with Tuples, Lists, Functions
